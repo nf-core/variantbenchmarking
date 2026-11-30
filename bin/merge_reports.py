@@ -28,6 +28,7 @@ def get_svbenchmark_results(file_paths):
     merged_df = pd.DataFrame()
 
     DTP_pattern = re.compile(r'Number of detected true variants \(.*\): (\d+)')
+    PTP_pattern = re.compile(r'Number of predictions that are true \(.*\): (\d+)')
     FN_pattern = re.compile(r'Number of undetected true variants \(.*\): (\d+)')
     FP_pattern = re.compile(r'Number of false positives \(.*\): (\d+)')
     recall_pattern = re.compile(r'Recall\s*\(.*?\):\s*(\d+(?:\.\d+)?)%')
@@ -41,6 +42,7 @@ def get_svbenchmark_results(file_paths):
             text = f.read()
 
         DTP_match = DTP_pattern.search(text)
+        PTP_match = PTP_pattern.search(text)
         FN_match = FN_pattern.search(text)
         FP_match = FP_pattern.search(text)
         recall_match = recall_pattern.search(text)
@@ -53,7 +55,7 @@ def get_svbenchmark_results(file_paths):
             'Caller': caller,
             'TP_base': [int(DTP_match.group(1)) if DTP_match else 'NA'],
             'FP': [int(FP_match.group(1)) if FP_match else 'NA'],
-            'TP_comp': [int(DTP_match.group(1)) if DTP_match else 'NA'],
+            'TP_comp': [int(PTP_match.group(1)) if PTP_match else 'NA'],
             'FN': [int(FN_match.group(1)) if FN_match else 'NA'],
             'Recall': [float(recall_match.group(1))/100 if recall_match else 'NA'],
             'Precision': [float(precision_match.group(1))/100 if precision_match else 'NA'],

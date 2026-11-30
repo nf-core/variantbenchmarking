@@ -8,7 +8,7 @@
                             "benchmark_tool": "svbenchmark",
                             "vartype": "structural"
                         },
-                        "svbenchmark.summary.csv:md5,4814f1e7104482a32b89283eafd8892a"
+                        "svbenchmark.summary.csv:md5,26053f8440dde88afebadb1f672d6df6"
                     ]
                 ],
                 "1": [
@@ -30,7 +30,7 @@
                             "benchmark_tool": "svbenchmark",
                             "vartype": "structural"
                         },
-                        "svbenchmark.summary.csv:md5,4814f1e7104482a32b89283eafd8892a"
+                        "svbenchmark.summary.csv:md5,26053f8440dde88afebadb1f672d6df6"
                     ]
                 ],
                 "versions_python": [
