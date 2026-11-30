@@ -207,7 +207,7 @@
                 "multiqc_bcftools_stats.txt:md5,b2087064caa025024dd5cf9322b571a4",
                 "multiqc_citations.txt:md5,5cbab4ecbe14049d965fd97bd61d252b",
                 "multiqc_survivor.txt:md5,959dc53884368cf2f85d18be5c627b99",
-                "multiqc_variant_calling_summary_svbenchmark.txt:md5,8fdcd482b04882572cee4f68ad9baf99",
+                "multiqc_variant_calling_summary_svbenchmark.txt:md5,62d94bf864285ec23b23f99a3bbc4824",
                 "test1.delly.bcftools_stats.txt:md5,25dc1d44193b6ace3ff3b2f944b456d5",
                 "test1.delly_mqc.stats:md5,b0d58a47ed7f1231055be3a64d585268",
                 "test2.lumpy.bcftools_stats.txt:md5,1dccf00b256a989f062db67646fa8db2",
