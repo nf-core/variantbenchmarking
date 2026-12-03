@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Fixed`
 
+- Use predicted true positives for `TP_comp` in SVanalyzer summary tables ([#364](https://github.com/nf-core/variantbenchmarking/issues/364)).
+
 ### `Dependencies`
 
 | Dependency | Old version | New version |

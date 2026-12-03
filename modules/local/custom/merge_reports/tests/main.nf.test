@@ -29,8 +29,12 @@ nextflow_process {
         }
 
         then {
+            assert process.success
+            def delly = file(process.out.summary[0][1]).readLines().find {
+                it.startsWith('test1,test1.HG002.delly.report,')
+            }.split(',')
             assertAll(
-                { assert process.success },
+                { assert delly[3] == '22' && delly[5] == '24' },
                 { assert snapshot(process.out).match() }
             )
         }
