@@ -294,10 +294,10 @@ Example cmd:
 Please note that truvari is the only tool which can work with UNRESOLVED (without sequence) structural variants. Moreover, svbenchmark and wittyer analysis will require explicte SVTYPE and SVLEN annotations. Moreover, wittyer does not support BND type of variants. It is recommended to either exclude (filter) them out or convert them to other types before analysis.
 
 - A special analysis for Break-Ends (SVTYPE=BND) is also possible. Please combine it with (_svdecompose_) to convert structural variants (both from truth and test cases) to Break-Ends if your inputs are not already in that type.
-  - ([rtg bndeval](https://realtimegenomics.com/products/rtg-tools))
+  - ([rtg bndeval](https://realtimegenomics.com/products/rtg-tools)), selected with `--method rtgtools` when `--variant_type structural`
 
 Example cmd:
-`--analysis germline --variant_type structural --method "bndeval" --sv_standardization svdecompose`
+`--analysis germline --variant_type structural --method "rtgtools" --sv_standardization svdecompose`
 
 - _Copy number variations_: Germline or somatic samples for copy number variant type of variants. If you think your file includes small variants, they can be filtered using SURVIVOR tools described above. You can also filter SVTYPE=CNV using bcftools expressions (`include_expression`)
 
