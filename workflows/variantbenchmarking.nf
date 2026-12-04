@@ -85,10 +85,8 @@ workflow VARIANTBENCHMARKING {
             }
         }
     }
-    if (params.method ==~ /.*(?:intersect).*/) {
-        if (!params.regions_bed || !params.truth_vcf){
-            error "[nf-core/variantbenchmarking] ERROR: Please specify --regions_bed to perform intersect analysis"
-        }
+    if (params.method.contains("intersect") && !params.regions_bed) {
+        error "[nf-core/variantbenchmarking] ERROR: Please specify --regions_bed (truth regions) to perform intersect analysis"
     }
 
     if (params.preprocess?.contains("filter_contigs") && !params.genome) {

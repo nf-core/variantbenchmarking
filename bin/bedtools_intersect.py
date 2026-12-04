@@ -107,7 +107,7 @@ if __name__ == "__main__":
     parser.add_argument("output_prefix", help="Prefix for output files")
     parser.add_argument("test_tool", choices=["bed", "facets", "controlfreec", "cnvkit", "caveman", "ascat"], default="bed", help="Specify the tool used for test file (default: bed)")
     parser.add_argument("genome", choices=["GRCh37", "GRCh38"], help="Reference genome build: GRCh37 (no 'chr' prefix) or GRCh38 (with 'chr' prefix)")
-    parser.add_argument("--min_overlap", type=float, default=1e-9, help="Minimum overlap required as a fraction between the files")
+    parser.add_argument("--min_overlap", type=float, default=0.5, help="Minimum reciprocal overlap required as a fraction of each interval (default: 0.5)")
 
     args = parser.parse_args()
 
