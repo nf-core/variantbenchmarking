@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Use predicted true positives for `TP_comp` in SVanalyzer summary tables ([#364](https://github.com/nf-core/variantbenchmarking/issues/364)).
 - `--method intersect` no longer requires `--truth_vcf`, and `bedtools_intersect.py` defaults to a 0.5 reciprocal overlap instead of 1e-9 ([#368](https://github.com/nf-core/variantbenchmarking/issues/368)).
+- `--method aardvark` now requires `--truth_vcf` and `--truth_id` (or `--ensemble_truth`), like the other truth-based methods; previously it ran nothing and exited without error when no truth VCF was given.
 
 ### `Dependencies`
 
