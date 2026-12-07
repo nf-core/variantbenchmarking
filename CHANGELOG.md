@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### `Fixed`
 
 - Use predicted true positives for `TP_comp` in SVanalyzer summary tables ([#364](https://github.com/nf-core/variantbenchmarking/issues/364)).
+- Remove `bndeval` as a `--method` value: it passed validation but ran nothing. Use `--method rtgtools` with `--variant_type structural` to run `rtg bndeval` ([#367](https://github.com/nf-core/variantbenchmarking/issues/367)).
 - `--method intersect` no longer requires `--truth_vcf`, and `bedtools_intersect.py` defaults to a 0.5 reciprocal overlap instead of 1e-9 ([#368](https://github.com/nf-core/variantbenchmarking/issues/368)).
 
 ### `Dependencies`
